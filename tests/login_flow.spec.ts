@@ -20,10 +20,8 @@ test.describe('Serri Zen Dashboard QA Automation - Candidate: sameer', () => {
     await page.getByRole('textbox', { name: 'Enter Password' }).fill(PASSWORD);
     await page.getByRole('button', { name: 'Continue with Email' }).click();
 
-    // 🌟 BULLETPROOF FIX: Wait for the URL instead of a flaky UI sidebar element
     await page.waitForURL('**/chatbot', { timeout: 15000 });
-    
-    // Meaningful Assertion: Verify the URL successfully changed to the dashboard
+
     expect(page.url()).toContain('chatbot');
   });
 });

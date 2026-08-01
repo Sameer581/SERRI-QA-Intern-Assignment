@@ -32,12 +32,10 @@ test.describe('Serri Zen Dashboard QA Automation - Candidate: sameer', () => {
     const searchBar = page.getByPlaceholder('Search by name, phone or email');
     await expect(searchBar).toBeVisible({ timeout: 15000 });
 
-    // Search for your manually created contact
     const testContactName = 'sameer_test_search_contact'; 
     await searchBar.fill(testContactName);
     await searchBar.press('Enter');
 
-    // Assertion: Check if the contact name appears in the results
     const contactRow = page.getByRole('cell', { name: testContactName, exact: false });
     await expect(contactRow.first()).toBeVisible({ timeout: 10000 });
   });

@@ -11,7 +11,7 @@ const PASSWORD = process.env.TEST_PASS as string;
 test.describe('Serri Zen Dashboard QA Automation - Candidate: sameer', () => {  
     // Flow 3: Create a Template
   test('Flow 3: Create a new template and verify it appears in list', async ({ page }) => {
-    // 1. Login (Using our bulletproof method)
+    // 1. Login
     await page.goto(BASE_URL);
     await page.getByRole('textbox', { name: 'Enter your Email' }).fill(USERNAME);
     await page.getByRole('button', { name: 'Continue' }).click();
@@ -20,15 +20,15 @@ test.describe('Serri Zen Dashboard QA Automation - Candidate: sameer', () => {
     await page.waitForURL('**/chatbot', { timeout: 15000 });
     await page.waitForTimeout(2000); 
 
-    // 2. Navigate to Templates module (Bypassing hidden sidebar)
+    // 2. Navigate to Templates module
     await page.goto('https://app.beta.serri.co.in/template-message');
     await page.getByRole('button', { name: 'New Template' }).click();
 
-    // 3. Fill out the Template Form (Cleaned up from Codegen)
+    // 3. Fill out the Template Form
     const templateName = 'sameer_welcome_message_02'; // Mandatory Candidate Prefix!
     await page.getByRole('textbox', { name: 'Template name *' }).fill(templateName);
     
-    // Select Category (Utility)
+    // Select Category
     await page.getByText('Utility').click();
 
     // Select Account

@@ -33,20 +33,3 @@ npx playwright test
 Bash
 npx playwright show-report
 
-### 2. Package and Submit
-You have two options for your code: a GitHub link OR a Zip file. 
-
-**If you are Zipping the code:**
-1. Make absolutely sure you **DELETE the `node_modules` folder** inside your project directory before you zip it, otherwise the file will be too large to email.
-2. Zip your project folder.
-3. Zip your Evidence folder.
-
-**The Final Email:**
-Compose a single email to **`hr@serri.club`** containing:
-*   **Subject Line:** QA Tester Intern Assignment Submission - Candidate: sameer
-*   **Body:** Keep it professional and brief. 
-*   **Attachments:** 
-    1. Your zipped code (or GitHub link).
-    2. Your Bug Reports (PDF).
-    3. Your Strategy Note (PDF).
-    4. Your Evidence Folder (Zipped).
